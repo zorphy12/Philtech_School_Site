@@ -1,0 +1,2 @@
+<?php
+require 'sample.php';
